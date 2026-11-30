@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const updated = 'June 14, 2026';
+const updated = 'November 30, 2026';
 
 function H({ children }: { children: React.ReactNode }) {
   return <h2 className="mt-10 text-lg font-semibold text-ink">{children}</h2>;
@@ -64,6 +64,22 @@ export default function PrivacyPage() {
               'To analyze usage, maintain security, prevent fraud, and comply with legal obligations.',
             ]}
           />
+
+
+          <H>Cookies &amp; Analytics</H>
+          <P>
+            The Services use cookies and similar technologies. These include
+            Google Analytics 4, which collects pages viewed, device and browser
+            data, and approximate location through cookies. Google processes
+            this data so we can understand how visitors use the Services.
+          </P>
+          <P>
+            You can manage or block cookies through your browser settings. To
+            opt out of Google Analytics, visit{' '}
+            <a href="https://tools.google.com/dlpage/gaoptout" className="link-accent">
+              Google&apos;s opt-out tools
+            </a>.
+          </P>
 
           <H>SMS Communications</H>
           <P>
