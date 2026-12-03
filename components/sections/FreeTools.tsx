@@ -8,7 +8,7 @@ export function FreeTools() {
         <div className="card mx-auto max-w-2xl p-8 md:p-10 text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-xs font-medium uppercase tracking-[0.18em] text-accent">
             <Sparkles size={12} aria-hidden="true" />
-            Free Tool
+            Try It
           </div>
 
           <h2

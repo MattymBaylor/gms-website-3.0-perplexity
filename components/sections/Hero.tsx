@@ -93,7 +93,7 @@ export function Hero() {
             className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:items-center sm:justify-center"
           >
             <a href="#cta" className="btn-primary px-8 py-4 text-lg">
-              Get My Free Demo <ArrowRight size={18} />
+              Get My Demo <ArrowRight size={18} />
             </a>
             <a
               href="#case-studies"

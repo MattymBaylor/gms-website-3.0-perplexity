@@ -24,7 +24,7 @@ export function PrimaryCTA() {
             activates it, and you can call it yourself.
           </p>
           <p className="mt-3 text-sm text-ink-dim">
-            Free to try · 14-day trial, then <span className="text-ink-muted">$397/mo</span> · No
+            14-day free trial, then <span className="text-ink-muted">$397/mo</span> · No
             contracts
           </p>
         </div>

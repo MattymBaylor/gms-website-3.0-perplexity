@@ -72,7 +72,7 @@ export default function PricingPage() {
                 </p>
 
                 <a href="#cta" className="btn-primary mt-6 w-full justify-center">
-                  Start Free — Get Your Demo <ArrowRight size={16} />
+                  Get Your Demo <ArrowRight size={16} />
                 </a>
                 <a href="tel:+12392599975" className="btn-ghost mt-3 w-full justify-center">
                   <Phone size={16} /> Hear it live: (239) 259-9975

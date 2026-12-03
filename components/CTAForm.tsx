@@ -317,11 +317,11 @@ export function CTAForm() {
               <Loader2 size={18} className="animate-spin" /> Sending…
             </>
           ) : (
-            'Get My Free Demo'
+            'Get My Demo'
           )}
         </button>
         <p className="text-center text-xs text-ink-dim">
-          Free. No card, no call required. Your agent arrives by email within 24 hours.
+          No card, no call required. Your agent arrives by email within 24 hours.
         </p>
       </div>
     </form>
