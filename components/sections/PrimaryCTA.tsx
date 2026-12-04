@@ -23,10 +23,6 @@ export function PrimaryCTA() {
             <span className="text-ink">Within 24 hours it lands in your inbox.</span> One click
             activates it, and you can call it yourself.
           </p>
-          <p className="mt-3 text-sm text-ink-dim">
-            Free to try · 14-day trial, then <span className="text-ink-muted">$397/mo</span> · No
-            contracts
-          </p>
         </div>
 
         <CTAForm />

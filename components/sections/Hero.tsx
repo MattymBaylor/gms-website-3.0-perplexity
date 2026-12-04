@@ -14,7 +14,7 @@ const CAPABILITIES = [
 export function Hero() {
   return (
     <section
-      className="relative overflow-hidden pt-32 pb-20 md:pt-36 md:pb-28"
+      className="relative overflow-hidden pt-24 pb-14 md:pt-36 md:pb-28"
       aria-labelledby="hero-heading"
     >
       {/* Ambient glow behind the hero */}
@@ -61,7 +61,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.15, duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-6 text-lead text-ink-muted"
+            className="mt-4 text-lead text-ink-muted md:mt-6"
           >
             Every homeowner calls multiple contractors. The one who answers first
             usually gets the job. <BrandName /> answers instantly, asks the
@@ -73,7 +73,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2, duration: 0.6 }}
-            className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3"
+            className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 md:mt-8 md:gap-y-3"
           >
             {CAPABILITIES.map((c) => (
               <li
@@ -90,7 +90,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.6 }}
-            className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:items-center sm:justify-center"
+            className="mt-6 flex flex-col items-center gap-3 sm:flex-row sm:items-center sm:justify-center sm:gap-4 md:mt-10"
           >
             <a href="#cta" className="btn-primary px-8 py-4 text-lg">
               Get My Free Demo <ArrowRight size={18} />
@@ -103,11 +103,21 @@ export function Hero() {
             </a>
           </motion.div>
 
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.35, duration: 0.6 }}
+            className="mt-3 text-sm text-ink-dim md:mt-4"
+          >
+            Free to try · 14-day trial, then <span className="text-ink-muted">$397/mo</span> · No
+            contracts
+          </motion.p>
+
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.45, duration: 0.6 }}
-            className="mt-8 inline-flex items-center gap-2 text-sm text-ink-dim"
+            className="mt-5 inline-flex items-center gap-2 text-sm text-ink-dim md:mt-8"
           >
             <Users size={14} className="text-accent" />
             <span>Trusted by 50+ home service businesses</span>
