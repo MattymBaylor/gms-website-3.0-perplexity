@@ -13,7 +13,7 @@ interface ValidateResponse {
 const SAMPLE = {
   audience:
     'Owners of US home-service businesses (HVAC, plumbing, roofing) doing $1M–$10M/yr who are sick of missed calls turning into lost jobs.',
-  goal: 'Get them to book a free demo of our 24/7 AI voice agent that answers, qualifies, and schedules calls.',
+  goal: 'Get them to book a demo of our 24/7 AI voice agent that answers, qualifies, and schedules calls.',
   messages: [
     'Stop losing jobs to voicemail. Our AI answers every call 24/7 and books the work for you.',
     'Hire the receptionist that never sleeps, never quits, and never misses a lead.',

@@ -33,7 +33,7 @@ export default function AIValidationPanelPage() {
           <div className="mx-auto max-w-3xl">
             {/* Header */}
             <p className="eyebrow">
-              Free Tool · by <BrandName />
+              Try It · by <BrandName />
             </p>
             <h1 className="mt-3 text-h1 font-semibold text-ink">
               AI Validation Panel

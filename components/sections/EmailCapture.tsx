@@ -43,7 +43,7 @@ export function EmailCapture() {
     <section className="section" aria-labelledby="email-capture-heading">
       <div className="container-prose">
         <div className="card mx-auto max-w-2xl p-8 md:p-10 text-center">
-          <p className="eyebrow">Free guide · Southwest Florida edition</p>
+          <p className="eyebrow">Guide · Southwest Florida edition</p>
           <h2 id="email-capture-heading" className="mt-3 text-h2 font-semibold text-ink">
             The True Cost of Missed Calls
           </h2>

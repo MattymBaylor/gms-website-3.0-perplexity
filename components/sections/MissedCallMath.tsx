@@ -201,7 +201,7 @@ export function MissedCallMath({ data }: { data: IndustryEconomics }) {
               </p>
               <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a href="#cta" className="btn-primary">
-                  Get Your Free Demo <ArrowRight size={16} />
+                  Get Your Demo <ArrowRight size={16} />
                 </a>
                 <button
                   type="button"

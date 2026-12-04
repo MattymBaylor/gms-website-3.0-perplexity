@@ -86,7 +86,7 @@ export function IndustryPage({
 
               <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
                 <a href="#cta" className="btn-primary px-8 py-4 text-lg">
-                  Get My Free Demo <ArrowRight size={18} />
+                  Get My Demo <ArrowRight size={18} />
                 </a>
                 <a
                   href="#case-studies"

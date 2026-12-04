@@ -329,7 +329,7 @@ export function RoofingPipeline() {
           {/* CTA row */}
           <div className="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <a href="/#cta" className="btn-primary">
-              Get Your Free Demo <ArrowRight size={16} />
+              Get Your Demo <ArrowRight size={16} />
             </a>
             <p className="text-xs text-ink-dim">
               15 agents · one roofing job · zero dropped handoffs.

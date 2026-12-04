@@ -79,7 +79,7 @@ export default function VoicePage() {
               </p>
               <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
                 <a href="#cta" className="btn-primary">
-                  Get Your Free Demo <ArrowRight size={16} />
+                  Get Your Demo <ArrowRight size={16} />
                 </a>
                 <a href="tel:+12392599975" className="btn-ghost">
                   <Phone size={16} /> Hear it live: (239) 259-9975
