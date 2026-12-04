@@ -59,7 +59,7 @@ export function VideoExplainer({
             <iframe
               className="absolute inset-0 h-full w-full"
               src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
-              title="growthmindset.ai — 30 second explainer"
+              title="growthmindset.ai · 30 second explainer"
               allow="accelerometer; autoplay; encrypted-media; picture-in-picture"
               allowFullScreen
             />

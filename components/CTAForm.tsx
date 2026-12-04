@@ -71,7 +71,7 @@ export function CTAForm() {
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email.trim())) {
-      setError('Please enter a valid email address — this is where your demo gets sent.');
+      setError('Please enter a valid email address. This is where your demo gets sent.');
       return;
     }
 
@@ -138,11 +138,11 @@ export function CTAForm() {
           </h3>
           <p className="mt-3 max-w-md text-ink-muted">
             <strong className="text-ink">Within 24 hours you&apos;ll get an email</strong> with a
-            voice agent trained on {data.business_name.trim() || 'your business'} — your services,
+            voice agent trained on {data.business_name.trim() || 'your business'}: your services,
             your service area, your reviews. One click activates it, and you can call it yourself.
           </p>
           <p className="mt-4 max-w-md text-sm text-ink-dim">
-            Check <span className="text-ink-muted">{data.email.trim()}</span> — a confirmation is on
+            Check <span className="text-ink-muted">{data.email.trim()}</span>: a confirmation is on
             its way now.
           </p>
         </div>
@@ -176,7 +176,7 @@ export function CTAForm() {
         <div>
           <h3 className="text-h2 font-semibold text-ink">That didn&apos;t go through.</h3>
           <p className="mt-2 max-w-md text-ink-muted">
-            Something on our end failed — your request was <strong>not</strong> received. Rather
+            Something on our end failed, and your request was <strong>not</strong> received. Rather
             than pretend otherwise, here are two ways to reach us that work right now.
           </p>
         </div>

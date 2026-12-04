@@ -68,7 +68,7 @@ export function Industries() {
               <Link
                 href={`/${i.slug}`}
                 className="group relative flex h-full w-full flex-col items-center gap-2 overflow-hidden rounded-2xl border border-white/[0.06] bg-[#121214] px-3 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] transition-all duration-300 hover:border-white/[0.1] hover:bg-[#131816] sm:px-4 sm:py-6"
-                aria-label={`${i.name} — AI voice agent details`}
+                aria-label={`${i.name}: AI voice agent details`}
               >
                 {/* Soft ambient green veil on hover */}
                 <span

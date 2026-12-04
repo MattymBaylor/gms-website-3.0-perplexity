@@ -16,7 +16,7 @@ const FAQS: QA[] = [
   },
   {
     q: 'I already have a receptionist. Do I still need this?',
-    a: 'Your receptionist handles one call at a time, during business hours. This handles 20 simultaneously, 24/7. Think of it as a force-multiplier — it filters and books the easy ones so your team only takes the calls that actually need a human.',
+    a: 'Your receptionist handles one call at a time, during business hours. This handles 20 simultaneously, 24/7. Think of it as a force-multiplier: it filters and books the easy ones so your team only takes the calls that actually need a human.',
   },
   {
     q: 'How fast is setup?',
@@ -28,7 +28,7 @@ const FAQS: QA[] = [
   },
   {
     q: 'Can it handle multiple calls at once?',
-    a: 'Yes — up to 20 simultaneous calls per number. No busy signals, no hold music, no "please hold." If 20 people call at the exact same second, all 20 get answered immediately.',
+    a: 'Yes, up to 20 simultaneous calls per number. No busy signals, no hold music, no "please hold." If 20 people call at the exact same second, all 20 get answered immediately.',
   },
   {
     q: 'Is there a long-term contract?',

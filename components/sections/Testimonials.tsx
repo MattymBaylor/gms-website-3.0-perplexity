@@ -61,7 +61,7 @@ export function Testimonials() {
         className="tm-viewport relative overflow-hidden"
         role="group"
         aria-roledescription="carousel"
-        aria-label="Industry testimonials — auto-scrolling, hover to pause"
+        aria-label="Industry testimonials, auto-scrolling. Hover to pause."
       >
         <div
           className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-bg to-transparent sm:w-20 md:w-28"

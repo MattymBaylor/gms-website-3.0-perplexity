@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: '%s · growthmindset.ai',
   },
   description:
-    'AI that answers your phone, qualifies the lead, and books the job — before they hang up. 24/7 voice agents built for HVAC, roofing, plumbing, and home services.',
+    'AI that answers your phone, qualifies the lead, and books the job before they hang up. 24/7 voice agents built for HVAC, roofing, plumbing, and home services.',
   keywords: [
     'AI voice agent',
     'home service AI',
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     siteName: 'growthmindset.ai',
     title: 'Every Missed Call Is a Job You\'ll Never Know You Lost',
     description:
-      'AI that answers your phone, qualifies the lead, and books the job — before they hang up.',
-    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'growthmindset.ai — AI Voice Agents for Home Service Contractors' }],
+      'AI that answers your phone, qualifies the lead, and books the job before they hang up.',
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'growthmindset.ai · AI Voice Agents for Home Service Contractors' }],
   },
   twitter: {
     card: 'summary_large_image',

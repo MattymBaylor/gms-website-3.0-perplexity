@@ -14,7 +14,7 @@ export function LivingFlow() {
     <section
       id="living-flow"
       className="section"
-      aria-label="Living Flow — how trusted agents move work"
+      aria-label="Living Flow: how trusted agents move work"
     >
       <div className="container-wide">
         <div className="relative">
@@ -33,7 +33,7 @@ export function LivingFlow() {
             <div className="overflow-hidden rounded-[10px] bg-[#0a0a0a]">
               <LivingFlowEmbed
                 src={SRC}
-                title="Living Flow landscape — interactive multi-agent workflow"
+                title="Living Flow landscape: interactive multi-agent workflow"
               />
             </div>
           </div>
