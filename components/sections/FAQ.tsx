@@ -20,7 +20,7 @@ const FAQS: QA[] = [
   },
   {
     q: 'How fast is setup?',
-    a: 'Twenty-four hour turnaround. We research your business, customize the agent to your service area and scripts, and have it live the next day.',
+    a: '48-hour turnaround. We research your business, customize the agent to your service area and scripts, and have it live in two days.',
   },
   {
     q: 'What if a caller wants to speak to a real person?',

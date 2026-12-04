@@ -20,7 +20,7 @@ export function PrimaryCTA() {
           <p className="mt-4 text-lead text-ink-muted">
             Fill this out and we&apos;ll build a voice agent trained on your business: your
             services, your service area, your reviews.{' '}
-            <span className="text-ink">Your demo agent lands in your inbox within 24 hours.</span> One click
+            <span className="text-ink">Your demo agent lands in your inbox within 48 hours.</span> One click
             activates it, and you can call it yourself.
           </p>
         </div>

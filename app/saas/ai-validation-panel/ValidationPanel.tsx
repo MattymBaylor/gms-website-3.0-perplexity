@@ -17,7 +17,7 @@ const SAMPLE = {
   messages: [
     'Stop losing jobs to voicemail. Our AI answers every call 24/7 and books the work for you.',
     'Hire the receptionist that never sleeps, never quits, and never misses a lead.',
-    'Most home-service businesses lose 30% of after-hours calls. We can fix that this week.',
+    'After-hours calls are the ones most likely to hit voicemail. We can fix that this week.',
   ].join('\n'),
 };
 

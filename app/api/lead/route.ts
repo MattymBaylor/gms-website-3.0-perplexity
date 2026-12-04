@@ -5,7 +5,7 @@ import { NextRequest, NextResponse } from 'next/server';
  *
  * Receives the demo CTA form payload and forwards it to the N8N webhook
  * "GMS Website — Demo Request Intake", which emails Matt the lead and then
- * sends the visitor their 24-hour confirmation.
+ * sends the visitor their 48-hour confirmation.
  *
  * Server-side forwarding (instead of fetching N8N directly from the
  * browser) lets us:

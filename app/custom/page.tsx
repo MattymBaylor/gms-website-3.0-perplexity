@@ -31,7 +31,7 @@ export default function CustomPage() {
         "Learns your service area, pricing structure, and scheduling rules.",
         "Integrates with your existing CRM, calendar, or scheduling tool.",
         "Handles industry-specific terminology and caller expectations.",
-        "24-hour turnaround — we research your business and have it live the next day.",
+        "48-hour turnaround: we research your business and have it live in two days.",
         "Ongoing optimization based on real call data and your feedback.",
       ]}
     />

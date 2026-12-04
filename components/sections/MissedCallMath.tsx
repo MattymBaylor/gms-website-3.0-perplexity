@@ -191,7 +191,7 @@ export function MissedCallMath({ data }: { data: IndustryEconomics }) {
           {scene === 3 && (
             <div key="s3" className="animate-fade-in text-center">
               <span className="inline-flex items-center gap-2 rounded-full border border-success/30 bg-success/10 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-success">
-                <Zap size={13} aria-hidden="true" /> AI answers in under a second
+                <Zap size={13} aria-hidden="true" /> AI picks up the moment it rings
               </span>
               <p className="mt-8 text-hero font-semibold tabular-nums text-success">
                 {fmt(lostMonthly)}

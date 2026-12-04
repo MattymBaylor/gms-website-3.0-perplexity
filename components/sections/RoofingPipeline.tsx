@@ -24,7 +24,7 @@ const STAGES: Stage[] = [
     track: 'sales',
     title: 'The call gets answered',
     agent: 'Intake Agent',
-    description: `A homeowner with a leak is calling three roofers; whoever picks up first usually wins. Answers in under a second, day or night, qualifies shingle vs. tile and insurance vs. cash, captures the address, and asks the preferred contact channel.`,
+    description: `A homeowner with a leak is calling three roofers; whoever picks up first usually wins. Picks up the moment it rings, day or night, qualifies shingle vs. tile and insurance vs. cash, captures the address, and asks the preferred contact channel.`,
     goesOut: 'Live answer + welcome confirmation',
     channel: 'sets the channel for everything after',
   },

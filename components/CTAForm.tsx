@@ -137,7 +137,7 @@ export function CTAForm() {
             We&apos;re building your agent.
           </h3>
           <p className="mt-3 max-w-md text-ink-muted">
-            <strong className="text-ink">Within 24 hours you&apos;ll get an email</strong> with a
+            <strong className="text-ink">Within 48 hours you&apos;ll get an email</strong> with a
             voice agent trained on {data.business_name.trim() || 'your business'}: your services,
             your service area, your reviews. One click activates it, and you can call it yourself.
           </p>
@@ -321,7 +321,7 @@ export function CTAForm() {
           )}
         </button>
         <p className="text-center text-xs text-ink-dim">
-          Free. No card, no call required. Your demo agent arrives by email within 24 hours.
+          Free. No card, no call required. Your demo agent arrives by email within 48 hours.
         </p>
       </div>
     </form>
