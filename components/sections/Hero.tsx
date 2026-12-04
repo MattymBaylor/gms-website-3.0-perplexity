@@ -5,7 +5,7 @@ import { ArrowRight, Check, Users } from 'lucide-react';
 import { BrandName } from '@/components/BrandName';
 
 const CAPABILITIES = [
-  'Answers in under 1 second',
+  'Picks up the moment it rings',
   'Qualifies every caller',
   'Books appointments automatically',
   'Available 24/7/365',
@@ -65,7 +65,7 @@ export function Hero() {
           >
             Every homeowner calls multiple contractors. The one who answers first
             usually gets the job. <BrandName /> answers instantly, asks the
-            right questions, captures the details, and books the appointment —
+            right questions, captures the details, and books the appointment,
             even when your team is busy serving customers.
           </motion.p>
 
@@ -120,7 +120,7 @@ export function Hero() {
             className="mt-5 inline-flex items-center gap-2 text-sm text-ink-dim md:mt-8"
           >
             <Users size={14} className="text-accent" />
-            <span>Trusted by 50+ home service businesses</span>
+            <span>Built for home service businesses</span>
           </motion.div>
         </div>
       </div>

@@ -103,7 +103,7 @@ export function AppointmentAgent() {
             Talk to the Agent Yourself
           </h2>
           <p className="mt-4 text-lead text-ink-muted">
-            Christina confirms online appointments. She&rsquo;s answering right now &mdash;
+            Christina confirms online appointments. She&rsquo;s answering right now:
             a live agent, not a recording. Push back on her, move the date, tell her you
             never booked it, and listen to what she does with that.
           </p>
@@ -124,7 +124,7 @@ export function AppointmentAgent() {
 
         <div className="mx-auto mt-8 max-w-2xl text-center">
           <p className="text-sm leading-relaxed text-ink-muted">
-            The brain &mdash; the prompt, the objection policy, the handoff rules &mdash;
+            The brain (the prompt, the objection policy, the handoff rules)
             lives in the orchestration layer, not the vendor. Already on Retell, Vapi,
             Bland or LiveKit? We build into it. Not yet? We recommend one and you keep the
             account. The voice is a config value, not a rebuild. In production this gets

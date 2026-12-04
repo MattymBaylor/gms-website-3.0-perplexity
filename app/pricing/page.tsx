@@ -19,14 +19,14 @@ export const metadata: Metadata = {
 };
 
 const INCLUDED = [
-  '24/7 AI voice agent — answers every call on the first ring',
+  '24/7 AI voice agent: answers every call on the first ring',
   'Lead qualification and intake in your voice and service area',
   'Appointment booking into your existing calendar or scheduler',
   'Automatic confirmation and follow-up texts on every call',
   'Missed-call recovery with instant callback',
   'Call summaries and transcripts sent straight to you',
   'English and Spanish call handling',
-  'Setup and tuning done for you — live in 48 hours',
+  'Setup and tuning done for you: your paid agent goes live in 48 hours',
 ];
 
 export default function PricingPage() {
@@ -51,7 +51,7 @@ export default function PricingPage() {
                 <span className="text-ink-muted">One booked job pays for it.</span>
               </h1>
               <p className="mt-6 text-lead text-ink-muted">
-                No tiers, no per-minute meter, no annual lock-in — a single flat rate that costs
+                No tiers, no per-minute meter, no annual lock-in. One flat rate that costs
                 less than one missed job a month.
               </p>
             </div>
@@ -72,7 +72,7 @@ export default function PricingPage() {
                 </p>
 
                 <a href="#cta" className="btn-primary mt-6 w-full justify-center">
-                  Start Free — Get Your Demo <ArrowRight size={16} />
+                  Get Your Free Demo <ArrowRight size={16} />
                 </a>
                 <a href="tel:+12392599975" className="btn-ghost mt-3 w-full justify-center">
                   <Phone size={16} /> Hear it live: (239) 259-9975

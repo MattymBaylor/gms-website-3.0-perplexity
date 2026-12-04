@@ -12,7 +12,7 @@ interface QA {
 const FAQS: QA[] = [
   {
     q: 'Does it really sound human?',
-    a: "Yes. The voice is powered by ElevenLabs with the latest conversational model — indistinguishable from a real receptionist for the vast majority of callers. We'll show you live in the demo.",
+    a: "Yes. The voice is powered by ElevenLabs with the latest conversational model, built to sound like a real receptionist. Judge for yourself in the demo.",
   },
   {
     q: 'I already have a receptionist. Do I still need this?',

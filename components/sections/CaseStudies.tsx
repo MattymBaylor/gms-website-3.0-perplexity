@@ -28,7 +28,7 @@ export function CaseStudies() {
             Real Jobs, Real Numbers, Real Lessons
           </h2>
           <p className="mt-4 text-lead text-ink-muted">
-            How the system actually works — straight from the team building it.
+            How the system actually works, straight from the team building it.
           </p>
         </div>
 

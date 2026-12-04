@@ -62,7 +62,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     industry: 'Plumbing',
     quote:
-      "We didn’t change our ads at all — just stopped losing the calls they generated. Revenue went up, and my office manager finally got her evenings back.",
+      "We didn’t change our ads at all, just stopped losing the calls they generated. Revenue went up, and my office manager finally got her evenings back.",
     name: 'Derek D.',
     company: 'First Care Plumbing & Water Damage Restoration',
   },

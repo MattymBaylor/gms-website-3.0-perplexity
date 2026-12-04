@@ -47,8 +47,8 @@ export function Industries() {
             Industries We Serve
           </h2>
           <p className="mt-4 text-lead text-ink-muted">
-            Trained on the language your callers actually use — the panic, the
-            timeline, the budget — so the AI sounds like it works at your shop, not
+            Trained on the language your callers actually use (the panic, the
+            timeline, the budget), so the AI sounds like it works at your shop, not
             a call center.
           </p>
         </div>

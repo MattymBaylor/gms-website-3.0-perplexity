@@ -18,7 +18,7 @@ const GA_ID = 'G-K90LREJCJF';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'growthmindset.ai — AI Voice Agents for Home Service Contractors',
+    default: 'growthmindset.ai · AI Voice Agents for Home Service Contractors',
     template: '%s · growthmindset.ai',
   },
   description:

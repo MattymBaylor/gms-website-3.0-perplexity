@@ -21,7 +21,7 @@ export function FreeTools() {
           <p className="mt-4 text-ink-muted">
             What used to cost <span className="text-ink">$20,000</span> in focus
             groups now costs <span className="text-ink">about a buck</span>. Paste
-            your audience, your goal, and a few message variants — four AI personas
+            your audience, your goal, and a few message variants. Four AI personas
             score them, surface objections, and rewrite the winner stronger. In
             under four minutes.
           </p>

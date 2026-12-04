@@ -257,7 +257,7 @@ export function CTAForm() {
         <Field
           id="website"
           label="Website"
-          hint="Optional — helps us learn your services and pull your reviews so the agent sounds like your business."
+          hint="Optional: helps us learn your services and pull your reviews so the agent sounds like your business."
           className="md:col-span-2"
         >
           <input
@@ -321,7 +321,7 @@ export function CTAForm() {
           )}
         </button>
         <p className="text-center text-xs text-ink-dim">
-          Free. No card, no call required. Your agent arrives by email within 24 hours.
+          Free. No card, no call required. Your demo agent arrives by email within 24 hours.
         </p>
       </div>
     </form>
