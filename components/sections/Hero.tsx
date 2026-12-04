@@ -97,7 +97,7 @@ export function Hero() {
             </a>
             <a
               href="#case-studies"
-              className="text-sm text-ink-muted underline underline-offset-4 transition-colors hover:text-ink"
+              className="inline-block min-h-6 text-sm leading-6 text-ink-muted underline underline-offset-4 transition-colors hover:text-ink"
             >
               or see the results first
             </a>
@@ -107,10 +107,10 @@ export function Hero() {
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.6 }}
-            className="mt-3 text-sm text-ink-dim md:mt-4"
+            className="mt-3 text-sm text-ink-muted md:mt-4"
           >
-            Free to try · 14-day trial, then <span className="text-ink-muted">$397/mo</span> · No
-            contracts
+            Free to try · 14-day trial, then <span className="text-ink-muted">$397/mo</span>
+            {' '}· <span className="whitespace-nowrap">No contracts</span>
           </motion.p>
 
           <motion.div
