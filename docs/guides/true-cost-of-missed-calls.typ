@@ -33,7 +33,7 @@
 
 // ---------- Title ----------
 #v(1.2in)
-#text(size: 10pt, fill: accent, weight: "semibold", tracking: 2pt)[FREE GUIDE · GROWTHMINDSET.AI]
+#text(size: 10pt, fill: accent, weight: "semibold", tracking: 2pt)[GUIDE · GROWTHMINDSET.AI]
 #v(10pt)
 #text(size: 34pt, weight: "bold")[The True Cost\ of Missed Calls]
 #v(6pt)
@@ -188,7 +188,7 @@ your real front door, and it's what this guide just priced.
     confirm — so you can hear it before you decide anything.
   ]
   #v(8pt)
-  #text(size: 12pt, weight: "semibold", fill: accent)[growthmindset.ai #h(6pt) → #h(6pt) Get Your Free Demo]
+  #text(size: 12pt, weight: "semibold", fill: accent)[growthmindset.ai #h(6pt) → #h(6pt) Get Your Demo]
 ]
 #v(10pt)
 #text(size: 9pt, fill: muted)[
